@@ -3,67 +3,102 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dough Mama</title>
+  <title>Dough Mama — Caitlyn Magtibay</title>
+  <meta name="description" content="Dough Mama: a case study by Caitlyn Magtibay. Big dreams start with little dough.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Didact+Gothic&family=Hanken+Grotesk:wght@400&family=Inter:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
-  <main class="page">
-    <header class="wrap">
-      <p><a class="back" href="projects.html">&larr; All wireframes</a></p>
-      <h1 class="title" style="margin-top:24px">Dough<br>Mama</h1>
-      <p class="tagline">Big dreams start with little dough.</p>
-      <p class="intro" style="margin-top:28px">In a historically male-dominated investing landscape, where only 55% of women surveyed feel confident in their investment knowledge compared to roughly 75% of men, Dough Mama aims to close the confidence gap by making investing more accessible, approachable, and empowering for women.</p>
+<body id="top">
+  <header class="nav">
+    <a class="nav__name" href="index.html">Caitlyn Magtibay</a>
+    <nav class="nav__links" aria-label="Main">
+      <a class="label" href="index.html#work" aria-current="page">Work</a>
+      <a class="label" href="index.html#about">About</a>
+      <a class="label" href="index.html#background">Studio</a>
+      <a class="pill label label--medium" href="index.html#contact">Let's talk</a>
+    </nav>
+  </header>
+
+  <main class="case">
+    <header class="case__intro">
+      <a class="case__back label muted" href="index.html#work">← All work</a>
+      <h1 class="case__title">Dough<br>Mama</h1>
+      <ul class="chips chips--small">
+        <li>Design Systems</li>
+        <li>Data Visualization</li>
+        <li>Front-End Prototyping</li>
+      </ul>
+      <p class="case__tagline">Big dreams start with little dough.</p>
+      <p class="case__text">In a historically male-dominated investing landscape, where only 55% of women surveyed feel confident in their investment knowledge compared to roughly 75% of men, Dough Mama aims to close the confidence gap by making investing more accessible, approachable, and empowering for women.</p>
     </header>
 
-    <section class="section wrap" aria-labelledby="person-heading" style="margin-top:72px">
-      <p class="eyebrow">01 / The person</p>
-      <h2 class="heading" id="person-heading">A dream with a $25,000 price tag</h2>
+    <section class="case__section" aria-labelledby="person-heading">
+      <p class="case__eyebrow">01 / The person</p>
+      <h2 class="case__heading case__heading--tight" id="person-heading">A dream with a $25,000 price tag</h2>
       <div class="person">
-        <div class="portrait">
-          <img src="images/ava.jpg" alt="Portrait of Ava">
-        </div>
-        <div class="person-text">
-          <h3>Meet Ava</h3>
-          <p>Ava, a recent college graduate just started her first full time job. She has a goal to move out and purchase her first home by May 2028. To do so, she plans on saving $25,000 for a down payment.</p>
-          <h3>Her Problem</h3>
-          <p>She's already started investing, but understanding market fluctuations, financial terminology, and how much she should contribute makes the journey feel uncertain.</p>
+        <div class="person__photo"><img src="images/dm-ava.jpg" alt="Portrait of Ava"></div>
+        <div class="person__text">
+          <h3 class="case__label">Meet Ava</h3>
+          <p class="case__text">Ava, a recent college graduate just started her first full time job. She has a goal to move out and purchase her first home by May 2028. To do so, she plans on saving $25,000 for a down payment.</p>
+          <h3 class="case__label">Her problem</h3>
+          <p class="case__text">She's already started investing, but understanding market fluctuations, financial terminology, and how much she should contribute makes the journey feel uncertain.</p>
         </div>
       </div>
     </section>
 
-    <section class="section wrap" aria-labelledby="exists-heading" style="margin-top:72px">
-      <p class="eyebrow align-right">02 / What exists</p>
-      <h2 class="heading align-right" id="exists-heading">The numbers only<br>tell half the story</h2>
-      <div class="cards">
-        <article class="card">
-          <h3>Where do I start?</h3>
+    <section class="case__section" aria-labelledby="exists-heading">
+      <div class="case__section--right">
+        <p class="case__eyebrow">02 / What exists</p>
+        <h2 class="case__heading case__heading--tight" id="exists-heading">The numbers only<br>tell half the story</h2>
+      </div>
+      <div class="info-cards">
+        <article class="info-card">
+          <h3 class="case__label">Where do I start?</h3>
           <p>What is investing? Where is your money going? What do all these terms mean? Is my money stuck? Where is my money really going?</p>
         </article>
-        <article class="card">
-          <h3>Existing platforms</h3>
+        <article class="info-card">
+          <h3 class="case__label">Existing platforms</h3>
           <p>When looking at existing investing platforms, many offer the tools needed to invest, but knowing how to use those tools is a different challenge. Some platforms focus heavily on buying and selling stocks, while others simplify investing through automation.</p>
         </article>
       </div>
     </section>
 
-    <section class="section wrap" aria-labelledby="proposal-heading" style="margin-top:58px">
-      <p class="eyebrow">03 / The proposal</p>
-      <h2 class="heading" id="proposal-heading">Understand<br>Explore<br>Grow</h2>
-      <p class="body-display" style="margin-top:16px">Dough Mama puts personal goals at the center of the investing experience. By combining accessible financial education, interactive planning, and guided contributions, the platform helps Ava understand where she stands, explore her possibilities, and take meaningful steps forward.</p>
+    <section class="case__section" aria-labelledby="proposal-heading">
+      <p class="case__eyebrow">03 / The proposal</p>
+      <h2 class="case__heading case__heading--tight" id="proposal-heading">Understand<br>Explore<br>Grow</h2>
+      <p class="case__text">Dough Mama puts personal goals at the center of the investing experience. By combining accessible financial education, interactive planning, and guided contributions, the platform helps Ava understand where she stands, explore her possibilities, and take meaningful steps forward.</p>
     </section>
 
-    <section class="section wrap" aria-labelledby="hard-heading" style="margin-top:300px">
-      <p class="eyebrow align-right">04/ A hard part</p>
-      <h2 class="heading align-right" id="hard-heading">Making the<br>unpredictable understandable</h2>
+    <section class="case__section case__section--right" aria-labelledby="hard-heading">
+      <p class="case__eyebrow">04 / A hard part</p>
+      <h2 class="case__heading" id="hard-heading">Making the<br>unpredictable<br>understandable</h2>
     </section>
 
-    <section class="section wrap" aria-labelledby="why-heading" style="margin-top:140px">
-      <p class="eyebrow">00/ Why I built this way</p>
-      <h2 class="heading" id="why-heading">Designed for understanding</h2>
+    <section class="case__section" aria-labelledby="why-heading">
+      <p class="case__eyebrow">05 / Why I built this way</p>
+      <h2 class="case__heading" id="why-heading">Designed for understanding</h2>
+      <div class="shots">
+        <img src="images/dm-dashboard.png" alt="Dough Mama dashboard screen">
+        <img src="images/dm-accounts.png" alt="Dough Mama accounts screen">
+        <img src="images/dm-goal.png" alt="Dough Mama goal-focused screen">
+      </div>
     </section>
+
+    <a class="next" href="open-drawer.html">
+      <span class="label muted">Next project</span>
+      <span class="next__title">Open Drawer →</span>
+    </a>
   </main>
+
+  <footer class="footer">
+    <p class="muted">© 2026 Caitlyn Magtibay</p>
+    <nav class="footer__links" aria-label="Footer">
+      <a class="label" href="#">Instagram</a>
+      <a class="label" href="#">LinkedIn</a>
+      <a class="label" href="#top">Back to top ↑</a>
+    </nav>
+  </footer>
 </body>
 </html>
