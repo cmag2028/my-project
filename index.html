@@ -122,9 +122,57 @@
     <section class="contact" id="contact" aria-labelledby="contact-heading">
       <p class="label">04 — Open to freelance &amp; collaborations</p>
       <h2 class="contact__title" id="contact-heading">Let's create something<br>meaningful.</h2>
-      <a class="contact__button label--medium" href="mailto:caitlyn_arlene@icloud.com">Get in touch</a>
+      <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="15307ac6-e265-4c9d-a954-c0ac51808a0d">
+        <input type="hidden" name="subject" value="New message from your portfolio site">
+        <input type="hidden" name="from_name" value="Portfolio contact form">
+        <input type="checkbox" name="botcheck" class="contact-form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="contact-form__row">
+          <label class="contact-form__field">
+            <span class="label">Name</span>
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label class="contact-form__field">
+            <span class="label">Email</span>
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+        </div>
+        <label class="contact-form__field">
+          <span class="label">Message</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="contact__button label--medium" type="submit">Send message</button>
+        <p class="contact-form__status" role="status" aria-live="polite"></p>
+      </form>
     </section>
   </main>
+
+  <script>
+    // Sends the form without leaving the page and shows the result under the button.
+    const form = document.getElementById('contact-form');
+    const status = form.querySelector('.contact-form__status');
+    const button = form.querySelector('button');
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      button.disabled = true;
+      status.textContent = 'Sending…';
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form),
+        });
+        const result = await response.json();
+        if (!response.ok || !result.success) throw new Error(result.message);
+        form.reset();
+        status.textContent = "Thank you! Your message is on its way — I'll be in touch soon.";
+      } catch {
+        status.textContent = 'Sorry, something went wrong. Please try again, or reach me on LinkedIn.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
 
   <footer class="footer">
     <p class="muted">© 2026 Caitlyn Magtibay</p>
