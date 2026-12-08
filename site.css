@@ -389,3 +389,15 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 @media (max-width: 760px) {
   .contact-form__row { grid-template-columns: 1fr; }
 }
+
+/* Case study images synced from the Figma wireframes */
+.case__img { display: block; width: 100%; height: auto; margin-top: 32px; }
+.case__img + .case__text { margin-top: 24px; }
+.case__label--gap { margin-top: 40px; }
+.case__label--gap + .case__img { margin-top: 12px; }
+.walk { margin-top: 48px; }
+.walk .case__img { margin-top: 12px; }
+.info-card p + p { margin-top: 4px; }
+.ba-labels { display: grid; grid-template-columns: 1fr 1fr; margin-top: 32px; text-align: center; font-family: var(--serif); font-weight: 300; font-size: 28px; }
+.ba-labels + .case__img { margin-top: 12px; }
+.case__section--right .info-cards, .case__section--right > .case__text { text-align: left; }
