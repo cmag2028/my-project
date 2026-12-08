@@ -280,5 +280,5 @@ figure { margin: 0; }
 .slide--split .details img:only-child { height: 100%; }
 
 /* No orphans: keep the last line of text from holding a single word */
-p, li, dd, figcaption, blockquote { text-wrap: pretty; }
-h1, h2, h3, h4 { text-wrap: balance; }
+p, blockquote { text-wrap: pretty; }
+.eyebrow, .label, .section-label, .small-caps, .case__eyebrow, .case__tagline, .case__label { text-wrap: wrap; }

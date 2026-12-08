@@ -96,18 +96,18 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 .hero__portrait::before {
   content: "";
   position: absolute;
-  left: 10%;
-  top: 8.33%;
-  width: 90%;
-  height: 91.67%;
+  left: 23%;
+  top: 25%;
+  width: 73.67%;
+  height: 75%;
   background: var(--accent);
 }
 .hero__portrait img {
   position: absolute;
-  left: 0;
-  top: 0;
-  width: 90%;
-  height: 91.67%;
+  left: 14.83%;
+  top: 18.19%;
+  width: 73.67%;
+  height: 75%;
   object-fit: cover;
 }
 
@@ -455,5 +455,5 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 }
 
 /* No orphans: keep the last line of text from holding a single word */
-p, li, dd, figcaption, blockquote { text-wrap: pretty; }
-h1, h2, h3, h4 { text-wrap: balance; }
+p, blockquote { text-wrap: pretty; }
+.eyebrow, .label, .section-label, .small-caps, .case__eyebrow, .case__tagline, .case__label { text-wrap: wrap; }
