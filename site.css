@@ -423,3 +423,25 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
   .case--fig .info-cards--outline { margin-left: 0; margin-right: 0; }
   .info-cards--outline .info-card { padding: 24px 22px; }
 }
+
+/* Dough Mama 03 / 04: layouts from the Kakeibo wireframe */
+.dm-chart { display: block; width: calc(100% + 64px); max-width: none; height: auto; margin: 4px -32px 0; }
+.dm-intro-row { display: flex; align-items: flex-start; gap: 22px; margin-top: 22px; }
+.dm-intro-row img { flex: none; width: 147px; height: 147px; margin-left: -8px; }
+.dm-intro-row .case__text { margin-top: 18px; }
+.dm-hard { display: grid; grid-template-columns: 1fr 174px; column-gap: 16px; row-gap: 13px; margin-top: 8px; }
+.dm-hard .case__heading { grid-column: 1; grid-row: 1; margin-top: 0; }
+.dm-hard__how { grid-column: 2; grid-row: 1; width: 174px; height: auto; margin-top: 27px; }
+.dm-hard__house { grid-column: 1; grid-row: 2; width: 379px; max-width: 100%; height: auto; align-self: end; margin: 0 0 -6px 8px; }
+.dm-hard__tip { grid-column: 2; grid-row: 2; width: 174px; height: auto; align-self: end; }
+.dm-hard + .case__text { margin-top: 48px; }
+@media (max-width: 640px) {
+  .dm-chart { width: calc(100% + 40px); margin: 4px -20px 0; }
+  .dm-intro-row { flex-direction: column; gap: 8px; }
+  .dm-intro-row img { margin-left: 0; width: 120px; height: 120px; }
+  .dm-hard { grid-template-columns: 1fr 1fr; }
+  .dm-hard .case__heading { grid-column: 1 / -1; }
+  .dm-hard__how { grid-column: 1; grid-row: 2; width: 100%; margin-top: 16px; }
+  .dm-hard__tip { grid-column: 2; grid-row: 2; width: 100%; }
+  .dm-hard__house { grid-column: 1 / -1; grid-row: 3; width: 100%; margin: 0; }
+}
