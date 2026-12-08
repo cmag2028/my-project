@@ -282,3 +282,7 @@ figure { margin: 0; }
 /* No orphans: keep the last line of text from holding a single word */
 p, blockquote { text-wrap: pretty; }
 .eyebrow, .label, .section-label, .small-caps, .case__eyebrow, .case__tagline, .case__label { text-wrap: wrap; }
+
+/* Four-up grid (senior banners) */
+.grid--4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 640px) { .grid--4 { grid-template-columns: 1fr 1fr; } }
