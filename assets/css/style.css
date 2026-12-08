@@ -241,8 +241,19 @@ figure { margin: 0; }
   * { transition: none !important; scroll-behavior: auto !important; }
 }
 
-/* Keep split slides inside the viewer frame */
-.slide--split { grid-template-rows: minmax(0, 1fr); }
-.slide--split > img, .slide--split .details { min-height: 0; }
-.slide--split .details { grid-auto-rows: minmax(0, 1fr); }
+/* Keep split slides inside the viewer frame (works in Safari, Chrome and Firefox):
+   the main photo and the detail column are pinned to the slide's edges, so no
+   photo can grow taller than the viewer. */
+.slide { overflow: hidden; }
+.slide--split { display: block; }
+.slide--split > img {
+  position: absolute; top: 0; bottom: 0; left: 0;
+  width: calc(57.14% - 7px); height: 100%;
+}
+.slide--split .details {
+  position: absolute; top: 0; bottom: 0; right: 0;
+  width: calc(42.86% - 7px);
+  display: flex; flex-direction: column; gap: 14px;
+}
+.slide--split .details img { flex: 1 1 0; min-height: 0; height: auto; width: 100%; }
 .project-info .lede { font-size: 16px; margin: 0; }
