@@ -257,3 +257,7 @@ figure { margin: 0; }
 }
 .slide--split .details img { flex: 1 1 0; min-height: 0; height: auto; width: 100%; }
 .project-info .lede { font-size: 16px; margin: 0; }
+
+.post a { display: block; }
+.post a img { transition: opacity .2s ease; }
+.post a:hover img { opacity: .88; }
