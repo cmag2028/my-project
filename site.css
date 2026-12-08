@@ -122,10 +122,14 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 .facts dd { font-family: var(--serif); font-size: 26px; }
 
 /* 02 — Background */
-.background { display: flex; flex-direction: column; gap: 64px; padding: 100px var(--pad) 120px; }
-.split { display: grid; grid-template-columns: 1fr 1fr; gap: 96px; }
+.background { display: flex; align-items: flex-start; padding: 120px var(--pad) 120px; }
+.background .section-label { flex: 0 0 420px; }
+.background__content { flex: 1; display: flex; flex-direction: column; gap: 56px; min-width: 0; }
+.timeline { display: flex; flex-direction: column; }
 .col-head { font-size: 14px; padding-bottom: 20px; border-bottom: 1px solid var(--ink); }
-.entry { display: flex; flex-direction: column; gap: 10px; padding: 32px 0; border-bottom: 1px solid var(--line); }
+.entry { display: grid; grid-template-columns: 248px 1fr; gap: 0 24px; padding: 32px 0; border-bottom: 1px solid var(--line); }
+.entry__when { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding-top: 10px; }
+.entry__body { display: flex; flex-direction: column; gap: 10px; }
 .entry__dates { display: flex; align-items: center; gap: 12px; }
 .badge {
   background: var(--accent);
@@ -205,7 +209,8 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
   .about { flex-direction: column; gap: 32px; }
   .about .section-label { flex: none; }
   .facts { grid-template-columns: repeat(2, 1fr); }
-  .split { gap: 48px; }
+  .background { flex-direction: column; gap: 32px; }
+  .background .section-label { flex: none; }
 }
 
 /* Phone */
@@ -216,7 +221,9 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
   .hero { flex-direction: column-reverse; align-items: stretch; padding-top: 24px; padding-bottom: 80px; }
   .hero__portrait { width: 100%; }
   .about, .background { padding-top: 72px; padding-bottom: 72px; }
-  .split, .cards { grid-template-columns: 1fr; }
+  .cards { grid-template-columns: 1fr; }
+  .entry { grid-template-columns: 1fr; gap: 12px; }
+  .entry__when { flex-direction: row; align-items: center; padding-top: 0; }
   .work__head { flex-direction: column; align-items: flex-start; }
   .contact { padding: 96px var(--pad); }
   .footer { flex-direction: column; align-items: flex-start; }
