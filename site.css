@@ -445,3 +445,11 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
   .dm-hard__tip { grid-column: 2; grid-row: 2; width: 100%; }
   .dm-hard__house { grid-column: 1 / -1; grid-row: 3; width: 100%; margin: 0; }
 }
+.case__img--bleed { width: calc(100% + 64px); max-width: none; margin-left: -32px; margin-right: -32px; }
+.dm-hard { padding-right: 21px; }
+.dm-hard__house { width: 377px; margin: 0 0 -6px -4px; }
+@media (max-width: 640px) {
+  .case__img--bleed { width: calc(100% + 40px); margin-left: -20px; margin-right: -20px; }
+  .dm-hard { padding-right: 0; }
+  .dm-hard__house { width: 100%; margin: 0; }
+}
