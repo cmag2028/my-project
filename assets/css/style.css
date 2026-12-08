@@ -261,3 +261,8 @@ figure { margin: 0; }
 .post a { display: block; }
 .post a img { transition: opacity .2s ease; }
 .post a:hover img { opacity: .88; }
+
+/* CSE sticker close-ups and photo crops */
+.post .ratio-11 { aspect-ratio: 1 / 1; object-fit: cover; }
+.slide img.top { object-position: center 20%; }
+.page-title + .chips { margin: 0 0 20px; }
