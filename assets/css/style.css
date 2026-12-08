@@ -266,3 +266,15 @@ figure { margin: 0; }
 .post .ratio-11 { aspect-ratio: 1 / 1; object-fit: cover; }
 .slide img.top { object-position: center 20%; }
 .page-title + .chips { margin: 0 0 20px; }
+
+/* Tag pills in brand blue */
+.chips li { border: 1.5px solid #C3DADF; }
+
+/* Wider description text so lines run longer */
+.lede, .page-intro { max-width: 1040px; }
+
+/* Slideshow photos: crop to each frame, never stretch (explicit heights so Safari crops too) */
+.slide img { max-width: none; object-fit: cover; }
+.slide--split .details { display: flex; flex-direction: column; gap: 14px; }
+.slide--split .details img { flex: none; width: 100%; height: calc((100% - 14px) / 2); }
+.slide--split .details img:only-child { height: 100%; }
