@@ -111,16 +111,56 @@
 
     <section class="case__section" aria-labelledby="proto-heading">
       <h3 class="case__label" id="proto-heading">Interactive prototype</h3>
-      <p class="case__text">Scroll inside the screen to explore Ava’s&nbsp;dashboard.</p>
-      <div class="mock">
+      <p class="case__text">Click through Ava’s dashboard: use the top nav, open the House Fund, and confirm a transfer to hit a&nbsp;milestone.</p>
+      <div class="mock proto" data-proto data-start="home">
         <div class="laptop">
           <div class="laptop__lid">
-            <div class="laptop__screen mock-scroll" tabindex="0" aria-label="Scrollable Dough Mama dashboard screen">
-              <img src="images/dm-dashboard.jpg" alt="Dough Mama dashboard: Hello Ava, House Fund progress, stock account performance chart, and total value, gain/loss and invested cards" width="1440" height="1354">
+            <div class="laptop__screen mock-scroll" tabindex="0" aria-label="Dough Mama dashboard prototype" aria-live="polite">
+              <div data-screen="home">
+                <img src="images/dm-dashboard.jpg" alt="Dough Mama dashboard: Hello Ava, House Fund progress, stock performance, totals and holdings" width="1440" height="1354">
+                <button class="hot" type="button" data-go="home" aria-label="Dashboard" style="left:4.17%;top:1.48%;width:10.76%;height:4.43%"></button>
+                <button class="hot" type="button" data-go="goal" aria-label="Goals" style="left:38.54%;top:1.48%;width:6.60%;height:4.43%"></button>
+                <button class="hot" type="button" data-go="accounts" aria-label="Portfolio" style="left:53.47%;top:1.48%;width:8.68%;height:4.43%"></button>
+                <button class="hot" type="button" data-go="move" aria-label="Move" style="left:70.49%;top:1.48%;width:6.60%;height:4.43%"></button>
+                <button class="hot" type="button" data-go="goal" aria-label="Open House Fund goal" style="left:30.97%;top:19.79%;width:65.21%;height:22.16%"></button>
+              </div>
+              <div data-screen="goal">
+                <img src="images/dm-goal-screen.jpg" alt="House Fund goal screen: on track, goal details, performance chart and recent contributions" width="1440" height="1354">
+                <button class="hot" type="button" data-go="home" aria-label="Dashboard" style="left:4.17%;top:1.48%;width:10.76%;height:4.43%"></button>
+                <button class="hot" type="button" data-go="goal" aria-label="Goals" style="left:38.54%;top:1.48%;width:6.60%;height:4.43%"></button>
+                <button class="hot" type="button" data-go="accounts" aria-label="Portfolio" style="left:53.47%;top:1.48%;width:8.68%;height:4.43%"></button>
+                <button class="hot" type="button" data-go="move" aria-label="Move" style="left:70.49%;top:1.48%;width:6.60%;height:4.43%"></button>
+              </div>
+              <div data-screen="accounts">
+                <img src="images/dm-accounts-screen.jpg" alt="Portfolio screen: asset allocation, your stocks and brokerage account" width="1440" height="1351">
+                <button class="hot" type="button" data-go="home" aria-label="Dashboard" style="left:4.17%;top:1.48%;width:10.76%;height:4.44%"></button>
+                <button class="hot" type="button" data-go="goal" aria-label="Goals" style="left:38.54%;top:1.48%;width:6.60%;height:4.44%"></button>
+                <button class="hot" type="button" data-go="accounts" aria-label="Portfolio" style="left:53.47%;top:1.48%;width:8.68%;height:4.44%"></button>
+                <button class="hot" type="button" data-go="move" aria-label="Move" style="left:70.49%;top:1.48%;width:6.60%;height:4.44%"></button>
+                <button class="hot" type="button" data-go="move" aria-label="Add money" style="left:36.04%;top:89.34%;width:26.04%;height:4.59%"></button>
+                <button class="hot" type="button" data-go="move" aria-label="Transfer into investments" style="left:65.90%;top:89.34%;width:26.11%;height:4.59%"></button>
+              </div>
+              <div data-screen="move">
+                <img src="images/dm-move-screen.jpg" alt="Move Money screen: selected account, amount, what to invest in, review and confirm" width="1440" height="1352">
+                <button class="hot" type="button" data-go="home" aria-label="Dashboard" style="left:4.17%;top:1.48%;width:10.76%;height:4.44%"></button>
+                <button class="hot" type="button" data-go="goal" aria-label="Goals" style="left:38.54%;top:1.48%;width:6.60%;height:4.44%"></button>
+                <button class="hot" type="button" data-go="accounts" aria-label="Portfolio" style="left:53.47%;top:1.48%;width:8.68%;height:4.44%"></button>
+                <button class="hot" type="button" data-go="move" aria-label="Move" style="left:70.49%;top:1.48%;width:6.60%;height:4.44%"></button>
+                <button class="hot" type="button" data-go="mile" aria-label="Confirm transfer" style="left:33.19%;top:92.16%;width:62.36%;height:3.85%"></button>
+              </div>
+              <div data-screen="mile">
+                <img src="images/dm-mile-screen.jpg" alt="Milestone screen: you hit 20% of your House Fund" width="1440" height="1354">
+                <button class="hot" type="button" data-go="home" aria-label="Dashboard" style="left:4.17%;top:1.48%;width:10.76%;height:4.43%"></button>
+                <button class="hot" type="button" data-go="goal" aria-label="Goals" style="left:38.54%;top:1.48%;width:6.60%;height:4.43%"></button>
+                <button class="hot" type="button" data-go="accounts" aria-label="Portfolio" style="left:53.47%;top:1.48%;width:8.68%;height:4.43%"></button>
+                <button class="hot" type="button" data-go="move" aria-label="Move" style="left:70.49%;top:1.48%;width:6.60%;height:4.43%"></button>
+                <button class="hot" type="button" data-go="goal" aria-label="View my goal" style="left:52.99%;top:37.15%;width:9.31%;height:2.88%"></button>
+              </div>
             </div>
           </div>
           <div class="laptop__base"></div>
         </div>
+        <button class="proto__restart" type="button" data-go="home">Restart</button>
       </div>
     </section>
 
@@ -144,5 +184,6 @@
       <a class="label" href="#top">Back to top ↑</a>
     </nav>
   </footer>
+  <script src="assets/js/proto.js"></script>
 </body>
 </html>

@@ -111,17 +111,48 @@
 
     <section class="case__section" aria-labelledby="proto-heading">
       <h3 class="case__label" id="proto-heading">Interactive prototype</h3>
-      <p class="case__text">Scroll inside the screen to explore Alice’s home&nbsp;dashboard.</p>
-      <div class="mock">
+      <p class="case__text">Tap through the app the way Alice would: sign in, open the pink vase, and use the bottom&nbsp;nav.</p>
+      <div class="mock proto" data-proto data-start="open">
         <div class="phone">
           <div class="phone__screen">
-            <div class="mock-scroll" tabindex="0" aria-label="Scrollable Welcome Back dashboard screen">
-              <img src="images/od-phone-screen.jpg" alt="Open Drawer Welcome Back dashboard: 20 total items, Add Item button, recently viewed pink vase and gold ring, and how-to tutorials" width="780" height="1908">
+            <div class="mock-scroll" tabindex="0" aria-label="Open Drawer app prototype" aria-live="polite">
+              <div data-screen="open">
+                <img src="images/od-open.jpg" alt="Welcome to Open Drawer splash screen" width="704" height="1488">
+                <button class="hot" type="button" data-go="signin" aria-label="Continue to sign in" style="left:0.00%;top:0.00%;width:100.00%;height:100.00%"></button>
+              </div>
+              <div data-screen="signin">
+                <img src="images/od-signin.jpg" alt="Open a Drawer sign-in screen with Sign In and Sign Up buttons" width="390" height="844">
+                <button class="hot" type="button" data-go="home" aria-label="Sign in" style="left:11.28%;top:70.73%;width:78.46%;height:4.74%"></button>
+                <button class="hot" type="button" data-go="home" aria-label="Sign up" style="left:11.28%;top:76.90%;width:78.46%;height:4.74%"></button>
+              </div>
+              <div data-screen="home" data-chrome="nav">
+                <img src="images/od-phone-screen.jpg" alt="Welcome Back dashboard: 20 total items, Add Item, recently viewed pink vase and gold ring, how-to tutorials" width="390" height="954">
+                <button class="hot" type="button" data-go="vase" aria-label="Open the pink vase" style="left:8.72%;top:40.88%;width:38.97%;height:19.18%"></button>
+              </div>
+              <div data-screen="vase" data-chrome="nav">
+                <img src="images/od-vase.jpg" alt="Pink Vase item profile with memory, notes and location" width="390" height="844">
+                <button class="hot" type="button" data-go="glass" aria-label="Back to Glassware" style="left:3.08%;top:3.32%;width:11.79%;height:5.21%"></button>
+              </div>
+              <div data-screen="glass" data-chrome="nav">
+                <img src="images/od-glass.jpg" alt="Glassware collection: orange pitcher, pink vase, candy jar, candlestick" width="390" height="844">
+                <button class="hot" type="button" data-go="home" aria-label="Back to dashboard" style="left:3.08%;top:3.32%;width:11.79%;height:5.21%"></button>
+                <button class="hot" type="button" data-go="vase" aria-label="Open the pink vase" style="left:52.56%;top:28.44%;width:41.28%;height:21.33%"></button>
+              </div>
+              <div data-screen="account" data-chrome="nav">
+                <img src="images/od-account.jpg" alt="My Account screen with profile, general settings and help" width="390" height="911">
+                <button class="hot" type="button" data-go="glass" aria-label="Favorited items" style="left:6.92%;top:37.76%;width:87.95%;height:6.15%"></button>
+              </div>
             </div>
             <img class="phone__top" src="images/od-phone-top.png" alt="" width="780" height="94">
             <img class="phone__nav" src="images/od-phone-nav.png" alt="" width="780" height="132">
+            <div class="phone__navhots">
+              <button class="hot" type="button" data-go="home" aria-label="Home" style="left:1%"></button>
+              <button class="hot" type="button" data-go="account" aria-label="Account" style="left:52%"></button>
+              <button class="hot" type="button" data-go="account" aria-label="Settings" style="left:79%"></button>
+            </div>
           </div>
         </div>
+        <button class="proto__restart" type="button" data-go="open">Restart</button>
       </div>
     </section>
 
@@ -145,5 +176,6 @@
       <a class="label" href="#top">Back to top ↑</a>
     </nav>
   </footer>
+  <script src="assets/js/proto.js"></script>
 </body>
 </html>
