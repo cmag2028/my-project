@@ -471,12 +471,12 @@ p, blockquote { text-wrap: pretty; }
 .phone__nav { position: absolute; left: 0; width: 100%; height: auto; pointer-events: none; z-index: 1; }
 .phone__nav { bottom: 0; }
 
-.laptop { width: 100%; max-width: 560px; }
-.laptop__lid { position: relative; margin: 0 6.1%; padding: 2.4% 2.4% 3.6%; background: #18181a; border: 1.5px solid #96989c; border-radius: 16px 16px 4px 4px; box-shadow: 0 14px 30px rgba(0,0,0,.16); }
-.laptop__lid::before { content: ""; position: absolute; top: 4px; left: 50%; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: #464648; }
+.laptop { width: min(1000px, 94vw); flex: none; }
+.laptop__lid { position: relative; margin: 0 6.1%; padding: 14px 14px 22px; background: #18181a; border: 1.5px solid #96989c; border-radius: 20px 20px 6px 6px; box-shadow: 0 14px 30px rgba(0,0,0,.16); }
+.laptop__lid::before { content: ""; position: absolute; top: 5px; left: 50%; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: #464648; }
 .laptop__screen { aspect-ratio: 16 / 10; background: #eff2f2; }
 .laptop__screen [data-screen] { width: 80%; margin: 0 auto; box-shadow: 0 0 12px rgba(0,0,0,.08); }
-.laptop__base { position: relative; height: 14px; border-radius: 2px 2px 12px 12px; background: linear-gradient(#dcdee0, #a8abb3); }
+.laptop__base { position: relative; height: 18px; border-radius: 2px 2px 16px 16px; background: linear-gradient(#dcdee0, #a8abb3); }
 .laptop__base::before { content: ""; position: absolute; top: 0; left: 50%; width: 16%; height: 5px; transform: translateX(-50%); border-radius: 0 0 5px 5px; background: #a0a2a6; }
 
 /* Clickable prototype hotspots */
@@ -496,3 +496,4 @@ p, blockquote { text-wrap: pretty; }
 .phone__time { font: 600 12px/1 -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; color: #1a1a1a; letter-spacing: -.01em; }
 .phone__island { position: absolute; left: 50%; top: 22%; width: 31%; height: 62%; transform: translateX(-50%); background: #000; border-radius: 999px; }
 .phone__icons { width: 52px; height: auto; }
+@media (max-width: 640px) { .laptop__lid { padding: 8px 8px 12px; border-radius: 12px 12px 4px 4px; } .laptop__base { height: 12px; } }
