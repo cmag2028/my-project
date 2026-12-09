@@ -286,3 +286,7 @@ p, blockquote { text-wrap: pretty; }
 /* Four-up grid (senior banners) */
 .grid--4 { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 640px) { .grid--4 { grid-template-columns: 1fr 1fr; } }
+
+/* Slightly smaller, centered click-throughs (baseball card templates) */
+.viewer--sm { max-width: 85%; margin-left: auto; margin-right: auto; }
+@media (max-width: 640px) { .viewer--sm { max-width: 100%; } }
