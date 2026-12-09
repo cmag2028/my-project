@@ -37,7 +37,7 @@
     <section class="about rule" id="about" aria-labelledby="about-heading">
       <p class="section-label">01 — About</p>
       <div class="about__content">
-        <h2 class="about__statement" id="about-heading">Driven by imagination, grounded in strategy.</h2>
+        <h2 class="about__statement" id="about-heading">Guided by creativity, grounded in strategy.</h2>
         <p class="about__body">I believe thoughtful design goes beyond aesthetics. It's about understanding people, telling meaningful stories, and creating experiences that resonate. Through visual communication, branding, and digital design, I aim to bridge creativity and strategy while making genuine connections with the people my work&nbsp;reaches.</p>
         <dl class="facts">
           <div><dt class="label muted">Studying</dt><dd>Graphic Design</dd></div>
@@ -53,7 +53,12 @@
       <div class="background__content">
         <h2 class="section-title" id="background-heading">Education &amp; experience</h2>
 
-        <div class="timeline">
+        <div class="toggle" role="tablist" aria-label="Background">
+          <button class="toggle__tab" type="button" role="tab" id="tab-education" aria-controls="panel-education" aria-selected="true">Education</button>
+          <button class="toggle__tab" type="button" role="tab" id="tab-experience" aria-controls="panel-experience" aria-selected="false" tabindex="-1">Experience</button>
+        </div>
+
+        <div class="timeline" role="tabpanel" id="panel-education" aria-labelledby="tab-education">
           <h3 class="col-head label label--medium">Education</h3>
           <article class="entry">
             <div class="entry__when"><p class="entry__dates label-sm muted">2024 — 2028</p></div>
@@ -72,7 +77,7 @@
           </article>
         </div>
 
-        <div class="timeline">
+        <div class="timeline" role="tabpanel" id="panel-experience" aria-labelledby="tab-experience" hidden>
           <h3 class="col-head label label--medium">Current roles</h3>
           <article class="entry">
             <div class="entry__when"><p class="entry__dates label-sm muted">Sep 2026 — Present</p><span class="badge">Present</span></div>
@@ -92,16 +97,6 @@
           </article>
         </div>
 
-        <div class="tools">
-          <p class="label muted">Tools</p>
-          <ul class="chips">
-            <li>Photoshop</li>
-            <li>Illustrator</li>
-            <li>InDesign</li>
-            <li>Lightroom</li>
-            <li>Figma</li>
-          </ul>
-        </div>
       </div>
     </section>
 
@@ -156,6 +151,26 @@
   </main>
 
   <script>
+    // Education / Experience toggle: shows one list at a time.
+    const tabs = [...document.querySelectorAll('.toggle__tab')];
+    const selectTab = (tab) => {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', on);
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => selectTab(tab));
+      tab.addEventListener('keydown', (e) => {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+        selectTab(next);
+        next.focus();
+      });
+    });
+
     // Sends the form without leaving the page and shows the result under the button.
     const form = document.getElementById('contact-form');
     const status = form.querySelector('.contact-form__status');

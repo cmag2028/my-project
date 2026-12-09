@@ -291,3 +291,6 @@ p, blockquote { text-wrap: pretty; }
 .viewer--sm { max-width: 85%; margin-left: auto; margin-right: auto; }
 @media (max-width: 640px) { .viewer--sm { max-width: 100%; } }
 .viewer--portrait { max-width: 480px; margin-left: auto; margin-right: auto; }
+
+/* Check Local First: front and back flyers shown at the same size */
+.post .ratio-flyer { aspect-ratio: 280 / 404; object-fit: cover; }
