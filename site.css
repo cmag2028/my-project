@@ -504,3 +504,16 @@ p, blockquote { text-wrap: pretty; }
 .phone__island { position: absolute; left: 50%; top: 22%; width: 31%; height: 62%; transform: translateX(-50%); background: #000; border-radius: 999px; }
 .phone__icons { width: 52px; height: auto; }
 @media (max-width: 640px) { .laptop__lid { padding: 8px 8px 12px; border-radius: 12px 12px 4px 4px; } .laptop__base { height: 12px; } }
+
+/* Dough Mama branding: color swatches and typeface card (matches Open Drawer design-system style) */
+.swatches { list-style: none; display: grid; grid-template-columns: repeat(5, 75px); gap: 12px; justify-content: center; margin-top: 40px; font-family: "Manrope", var(--sans); }
+.swatches li { display: flex; flex-direction: column; background: #fff; border: 1px solid #e2e2df; border-radius: 10px; overflow: hidden; }
+.swatches__chip { height: 56px; }
+.swatches__info { display: flex; flex-direction: column; gap: 2px; padding: 8px 8px 10px; font-size: 9px; color: #767676; }
+.swatches__info b { font-size: 8.5px; font-weight: 600; color: #1a1a1a; }
+.swatches__info small { font-size: 8px; }
+.typeface { width: 200px; margin: 24px auto 0; padding: 20px 20px 16px; background: #fff; border: 1px solid #e2e2df; border-radius: 10px; font-family: "Inter", var(--sans); color: #1a1a1a; }
+.typeface__role { font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; }
+.typeface__aa { margin-top: 6px; font-size: 64px; font-weight: 500; line-height: 1; }
+.typeface__name { margin-top: 8px; font-size: 12px; }
+@media (max-width: 480px) { .swatches { grid-template-columns: repeat(3, 75px); } }
