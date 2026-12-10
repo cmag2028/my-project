@@ -1,10 +1,10 @@
 /* Shared styles for every page, built from the Figma file "Caitlyn P04 Starter". */
 
-/* The display name uses Caitlyn's brand typeface if it is installed locally,
-   and falls back to Cormorant Garamond everywhere else. */
+/* The display name uses Caitlyn's brand typeface, Billie Eilish (Zane Studio), served from assets/fonts,
+   with Cormorant Garamond as the fallback while it loads. */
 @font-face {
   font-family: "Brand Display";
-  src: local("Billie Eilish"), local("Billie Eilish Regular"), local("BillieEilish-Regular");
+  src: url("assets/fonts/billie-eilish.otf") format("opentype");
   font-display: swap;
 }
 
