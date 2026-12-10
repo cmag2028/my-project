@@ -517,3 +517,10 @@ p, blockquote { text-wrap: pretty; }
 .typeface__aa { margin-top: 6px; font-size: 64px; font-weight: 500; line-height: 1; }
 .typeface__name { margin-top: 8px; font-size: 12px; }
 @media (max-width: 480px) { .swatches { grid-template-columns: repeat(3, 75px); } }
+
+/* Two typeface cards side by side (Open Drawer) */
+.typefaces { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
+.typefaces .typeface { margin: 0; }
+.typeface--display .typeface__aa, .typeface--display .typeface__name { font-family: "Instrument Serif", var(--serif); font-weight: 400; }
+.typeface--display .typeface__name { font-size: 18px; }
+.typeface--manrope .typeface__aa, .typeface--manrope .typeface__name { font-family: "Manrope", var(--sans); }
