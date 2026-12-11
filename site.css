@@ -550,3 +550,6 @@ p, blockquote { text-wrap: pretty; }
 
 /* Multi-paragraph body copy (e.g. Reflection) */
 .case__section > .case__text + .case__text { margin-top: 23px; }
+
+/* Branding description under swatches + typefaces */
+.brand__text { margin-top: 40px; }
