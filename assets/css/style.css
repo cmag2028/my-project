@@ -294,3 +294,12 @@ p, blockquote { text-wrap: pretty; }
 
 /* Check Local First: front and back flyers shown at the same size */
 .post .ratio-flyer { aspect-ratio: 280 / 404; object-fit: cover; }
+
+/* ENT 201 */
+.post .ratio-23 { aspect-ratio: 2 / 3; object-fit: cover; }
+.post .ratio-fair { aspect-ratio: 280 / 266; object-fit: cover; }
+.fair { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.stats { display: grid; gap: 32px; margin: 0; }
+.stats dt { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 300; font-size: clamp(48px, 6vw, 64px); line-height: 1; }
+.stats dd { margin: 6px 0 0; color: var(--muted, #6b6b6b); }
+@media (max-width: 640px) { .fair { grid-template-columns: 1fr; gap: 24px; } }
