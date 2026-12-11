@@ -599,3 +599,42 @@ p, blockquote { text-wrap: pretty; }
 /* Open Drawer walkthrough: phone screens open in the lightbox */
 .walk__phones > .zoom { flex: 1 1 0; min-width: 0; }
 .walk__phones > .zoom img { width: 100%; }
+
+/* Open Drawer — 03 / The proposal: belongings that pop out around the question */
+.pop-collage { position: relative; aspect-ratio: 16 / 9; width: calc(100% + 64px); margin: 32px -32px 0; container-type: inline-size; }
+.pop-collage__tile {
+  position: absolute; height: auto; translate: -50% -50%;
+  border-radius: 6%; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  rotate: var(--r, 0deg);
+  transition: transform 0.35s cubic-bezier(.34, 1.56, .64, 1), box-shadow 0.35s ease;
+}
+.pop-collage__tile--vase    { left: 15.4%; top: 25.8%; width: 17.5%; --r: 12deg;  --d: 0s; }
+.pop-collage__tile--pitcher { left: 79%;   top: 25.7%; width: 19.2%; --r: 18deg;  --d: .15s; }
+.pop-collage__tile--candy   { left: 46.5%; top: 78.6%; width: 18.9%; --r: 0deg;   --d: .3s; }
+.pop-collage__tile:hover { transform: scale(1.08); box-shadow: 0 14px 32px rgba(0, 0, 0, 0.18); }
+.pop-collage__question { position: absolute; left: 30.7%; top: 37.5%; margin: 0; font-size: 3.1cqw; line-height: 1.3; }
+
+/* Pop in once scrolled into view, then float gently */
+.pop-ready .pop-collage__tile { opacity: 0; scale: 0.4; }
+.pop-ready .pop-collage__question { opacity: 0; translate: 0 12px; transition: opacity .6s ease .45s, translate .6s ease .45s; }
+.pop-ready.is-in .pop-collage__question { opacity: 1; translate: 0 0; }
+.pop-ready.is-in .pop-collage__tile {
+  animation: tile-pop .7s cubic-bezier(.34, 1.56, .64, 1) var(--d) both, tile-float 5s ease-in-out calc(var(--d) + .8s) infinite;
+}
+@keyframes tile-pop {
+  0%   { opacity: 0; scale: 0.4; rotate: calc(var(--r) - 14deg); }
+  60%  { opacity: 1; scale: 1.1; }
+  100% { opacity: 1; scale: 1;   rotate: var(--r); }
+}
+@keyframes tile-float {
+  0%, 100% { translate: -50% -50%; }
+  50%      { translate: -50% calc(-50% - 6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pop-ready .pop-collage__tile, .pop-ready .pop-collage__question { opacity: 1; scale: 1; translate: -50% -50%; animation: none; transition: none; }
+  .pop-ready .pop-collage__question { translate: 0 0; }
+}
+@media (max-width: 640px) {
+  .pop-collage { width: calc(100% + 40px); margin: 24px -20px 0; }
+  .pop-collage__question { font-size: 3.6cqw; left: 28%; }
+}
