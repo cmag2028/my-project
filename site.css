@@ -553,3 +553,13 @@ p, blockquote { text-wrap: pretty; }
 
 /* Branding description under swatches + typefaces */
 .brand__text { margin-top: 40px; }
+
+/* Open Drawer — 01 / The person: square photo on the content edge, centered against the text (matches Figma) */
+.case--fig .person--centered { grid-template-columns: 250px 1fr; gap: 36px; align-items: center; margin-left: 0; }
+.person--centered .person__photo { height: 250px; }
+.person--centered .person__text .case__label + .case__text { margin-top: 8px; }
+.person--centered .person__text .case__text + .case__label { margin-top: 28px; }
+@media (max-width: 640px) {
+  .case--fig .person--centered { grid-template-columns: 1fr; gap: 24px; }
+  .person--centered .person__photo { max-width: 250px; }
+}
