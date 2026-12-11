@@ -69,7 +69,13 @@ button { font: inherit; color: inherit; }
   backdrop-filter: blur(8px);
 }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 28px; padding-bottom: 28px; gap: 24px; }
-.wordmark { font-family: var(--serif); font-size: 26px; }
+/* Name in the nav uses the same display font as the home page name (Billie Eilish), kept small */
+@font-face {
+  font-family: "Brand Display";
+  src: url("../fonts/billie-eilish.otf") format("opentype");
+  font-display: swap;
+}
+.wordmark { font-family: "Brand Display", var(--serif); font-size: 22px; letter-spacing: 0.02em; text-transform: uppercase; line-height: 1; }
 .nav-links { display: flex; align-items: center; gap: 44px; }
 .nav-links a { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
 .nav-links a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
