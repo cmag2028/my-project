@@ -588,3 +588,10 @@ p, blockquote { text-wrap: pretty; }
   .lightbox__next { right: calc(50% - 56px); }
   .lightbox__img { max-height: calc(100vh - 170px); }
 }
+
+/* Zoomable single images (lightbox) */
+.zoom { display: block; cursor: zoom-in; }
+.zoom img { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.zoom:hover img, .zoom:focus-visible img { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14); }
+.case__label--gap + .zoom { margin-top: 12px; }
+.case__label--gap + .zoom .case__img { margin-top: 0; }
