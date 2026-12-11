@@ -654,7 +654,7 @@ p, blockquote { text-wrap: pretty; }
   .pop-collage__question { font-size: 3.6cqw; left: 28%; }
 }
 
-/* Dough Mama — top of page, above the title: dark teal stripe with the logo drifting across */
+/* Dough Mama — page footer: full-width dark teal stripe with the logo drifting across */
 .dm-stripe { overflow: hidden; background: #273B3C; margin: 40px -32px 0; padding: 12px 0; }
 .dm-stripe__track { display: flex; width: max-content; animation: dm-stripe 40s linear infinite; }
 .dm-stripe__set { display: flex; align-items: center; gap: 60px; padding-right: 60px; }
@@ -669,4 +669,4 @@ p, blockquote { text-wrap: pretty; }
   .dm-intro-row--stripe { margin-top: 32px; }
 }
 .dm-intro-row--stripe .case__text { margin-top: 0; }
-.case__intro > .dm-stripe { align-self: stretch; margin-top: 32px; }
+.dm-stripe--footer, .dm-stripe.dm-stripe--footer { margin: 0; }
