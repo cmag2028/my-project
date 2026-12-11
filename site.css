@@ -530,3 +530,10 @@ p, blockquote { text-wrap: pretty; }
 .case__subheading + .info-cards { margin-top: 24px; }
 .info-cards--outline .info-card .case__label + p { margin-top: 10px; }
 .info-cards--outline .info-card p + .info-card__answer { margin-top: 12px; }
+
+/* Open Drawer — Meaning Meets Function image pair (matches Figma: equal heights, 16px gap) */
+.od-hard-pair { display: flex; gap: 16px; margin-top: 32px; align-items: flex-start; }
+.od-hard-pair img { display: block; height: auto; min-width: 0; }
+.od-hard-pair img:first-child { flex: 702 1 0; }
+.od-hard-pair img:last-child { flex: 945 1 0; }
+.od-hard-pair + .case__subheading { margin-top: 56px; }
