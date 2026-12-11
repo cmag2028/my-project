@@ -524,3 +524,9 @@ p, blockquote { text-wrap: pretty; }
 .typeface--display .typeface__aa, .typeface--display .typeface__name { font-family: "Instrument Serif", var(--serif); font-weight: 400; }
 .typeface--display .typeface__name { font-size: 18px; }
 .typeface--manrope .typeface__aa, .typeface--manrope .typeface__name { font-family: "Manrope", var(--sans); }
+
+/* 04 / A hard part — 3 questions */
+.case__subheading { margin-top: 56px; font-family: var(--serif); font-weight: 300; font-size: 34px; line-height: 1.1; }
+.case__subheading + .info-cards { margin-top: 24px; }
+.info-cards--outline .info-card .case__label + p { margin-top: 10px; }
+.info-cards--outline .info-card p + .info-card__answer { margin-top: 12px; }
