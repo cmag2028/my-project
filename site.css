@@ -144,8 +144,8 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 }
 .entry__title { font-family: var(--serif); font-size: 34px; line-height: 1.15; }
 .entry__meta { font-size: 15px; letter-spacing: 0.02em; }
-.entry__note { font-size: 17px; font-weight: 300; line-height: 1.6; color: var(--muted); }
-.entry__desc { font-size: 17px; line-height: 1.6; }
+.entry__note { font-size: 18px; font-weight: 300; line-height: 1.6; color: var(--muted); }
+.entry__desc { font-size: 18px; line-height: 1.6; }
 
 .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 12px; }
 .chips li { border: 1.5px solid var(--accent); border-radius: 999px; padding: 10px 20px; font-size: 15px; }
@@ -412,13 +412,13 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 /* Open Drawer: match the Analog wireframe in Figma */
 .case__title--img { line-height: 0; }
 .case__title--img img { width: 391px; max-width: 100%; height: auto; }
-.case--fig .case__section .case__text { font-weight: 400; font-size: 15px; line-height: 23px; }
+.case--fig .case__text { font-weight: 400; font-size: 18px; line-height: 27px; }
 .case--fig .walk .case__text { line-height: 20px; }
 .case--fig .case__text--offset { margin-left: auto; max-width: 494px; }
 .case--fig .case__section > .case__text + .case__img { margin-top: 32px; }
 .info-cards--outline { gap: 20px; }
 .info-cards--outline .info-card { filter: none; border: 1px solid var(--accent); padding: 28px 37px; }
-.info-cards--outline .info-card p { font-weight: 400; font-size: 15px; line-height: 1.3; color: #1d1a35; }
+.info-cards--outline .info-card p { font-weight: 400; font-size: 18px; line-height: 1.5; color: #1d1a35; }
 .info-cards--outline .info-card strong { font-weight: 500; }
 
 /* Both case studies: one left edge, cards line up with the person photo (frame edge in Figma) */
@@ -549,7 +549,7 @@ p, blockquote { text-wrap: pretty; }
 }
 
 /* Multi-paragraph body copy (e.g. Reflection) */
-.case__section > .case__text + .case__text { margin-top: 23px; }
+.case__section > .case__text + .case__text { margin-top: 27px; }
 
 /* Branding description under swatches + typefaces */
 .brand__text { margin-top: 40px; }
