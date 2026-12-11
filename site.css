@@ -655,17 +655,17 @@ p, blockquote { text-wrap: pretty; }
 }
 
 /* Dough Mama — 03 / The proposal: dark teal stripe with the logo drifting across */
-.dm-stripe { overflow: hidden; background: #273B3C; margin: 40px -32px 0; padding: 22px 0; }
+.dm-stripe { overflow: hidden; background: #273B3C; margin: 40px -32px 0; padding: 12px 0; }
 .dm-stripe__track { display: flex; width: max-content; animation: dm-stripe 40s linear infinite; }
-.dm-stripe__set { display: flex; align-items: center; gap: 72px; padding-right: 72px; }
-.dm-stripe__set img { width: 105px; height: auto; flex: none; }
+.dm-stripe__set { display: flex; align-items: center; gap: 60px; padding-right: 60px; }
+.dm-stripe__set img { width: 80px; height: auto; flex: none; }
 @keyframes dm-stripe { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .dm-intro-row--stripe { display: block; margin-top: 40px; }
 @media (prefers-reduced-motion: reduce) { .dm-stripe__track { animation: none; } }
 @media (max-width: 640px) {
-  .dm-stripe { margin: 32px -20px 0; padding: 16px 0; }
-  .dm-stripe__set { gap: 48px; padding-right: 48px; }
-  .dm-stripe__set img { width: 84px; }
+  .dm-stripe { margin: 32px -20px 0; padding: 10px 0; }
+  .dm-stripe__set { gap: 40px; padding-right: 40px; }
+  .dm-stripe__set img { width: 66px; }
   .dm-intro-row--stripe { margin-top: 32px; }
 }
 .dm-intro-row--stripe .case__text { margin-top: 0; }
