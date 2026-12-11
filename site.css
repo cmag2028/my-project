@@ -225,9 +225,21 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
   :root { --pad: 20px; }
   .nav { flex-direction: column; align-items: flex-start; }
   .nav__links { gap: 24px; flex-wrap: wrap; }
-  .hero { flex-direction: column-reverse; align-items: stretch; padding-top: 24px; padding-bottom: 80px; }
-  /* Phone: smaller portrait, box trimmed to the photo + blue block (no desktop whitespace), left-aligned with the text */
-  .hero__portrait { width: min(72vw, 300px); aspect-ratio: 469 / 570; align-self: flex-start; }
+  /* Phone hero: big name on top, then portrait beside the intro line, then the link */
+  .hero {
+    display: grid;
+    grid-template-columns: 42% 1fr;
+    grid-template-areas: "eyebrow eyebrow" "name name" "photo lede" "link link";
+    column-gap: 20px; row-gap: 28px;
+    align-items: center;
+    padding-top: 24px; padding-bottom: 80px;
+  }
+  .hero__intro { display: contents; }
+  .hero__intro .eyebrow { grid-area: eyebrow; }
+  .hero__name { grid-area: name; font-size: min(21vw, 84px); }
+  .hero__lede { grid-area: lede; font-size: 16px; line-height: 1.5; }
+  .hero .text-link { grid-area: link; justify-self: start; }
+  .hero__portrait { grid-area: photo; width: 100%; aspect-ratio: 469 / 570; }
   .hero__portrait img { left: 0; top: 0; width: 94.24%; height: 94.74%; }
   .hero__portrait::before { left: 13.86%; top: 13.33%; width: 86.14%; height: 86.67%; }
   .about, .background { padding-top: 72px; padding-bottom: 72px; }
