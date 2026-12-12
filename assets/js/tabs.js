@@ -13,6 +13,38 @@
       panels[j].hidden = !on;
     });
     if (focus) tabs[i].focus();
+    updateNext(i);
+  }
+
+  // Bottom "next" button: points to the next tab, and to the next project on the last tab
+  const next = document.getElementById('hz-next');
+  function updateNext(i) {
+    if (!next) return;
+    const label = next.querySelector('.label');
+    const title = next.querySelector('.next__title');
+    if (i < tabs.length - 1) {
+      next.href = '#' + panels[i + 1].id;
+      next.dataset.tab = i + 1;
+      label.textContent = 'Next';
+      title.textContent = tabs[i + 1].textContent + ' →';
+    } else {
+      next.href = next.getAttribute('data-final-href') || next.href;
+      delete next.dataset.tab;
+      label.textContent = next.dataset.finalLabel;
+      title.textContent = next.dataset.finalTitle;
+    }
+  }
+  if (next) {
+    next.setAttribute('data-final-href', next.getAttribute('href'));
+    next.addEventListener('click', e => {
+      if (next.dataset.tab === undefined) return;
+      e.preventDefault();
+      const n = +next.dataset.tab;
+      select(n);
+      history.replaceState(null, '', '#' + panels[n].id);
+      const top = list.getBoundingClientRect().top + window.scrollY - 24;
+      window.scrollTo({ top, behavior: 'smooth' });
+    });
   }
 
   tabs.forEach((t, i) => {
