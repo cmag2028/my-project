@@ -720,3 +720,14 @@ p, blockquote { text-wrap: pretty; }
 .cards--scroll { display: flex; gap: 32px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 16px; -webkit-overflow-scrolling: touch; }
 .cards--scroll > .card { flex: 0 0 calc(50% - 40px); scroll-snap-align: start; }
 @media (max-width: 760px) { .cards--scroll > .card { flex-basis: 85%; } }
+
+/* ---------- Shared nav: identical on every page (matches assets/css/style.css) ---------- */
+html { scrollbar-gutter: stable; }               /* no sideways shift on pages without a scrollbar */
+.nav { padding: 28px clamp(20px, 4.5vw, 64px); line-height: 1.2; min-height: 98px; box-sizing: border-box; }
+.nav__links a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.nav .pill { padding: 12px 24px; line-height: 1.2; }
+@media (max-width: 760px) {
+  .nav { flex-direction: column; align-items: flex-start; gap: 16px; padding: 20px; min-height: 0; }
+  .nav__links { gap: 24px; flex-wrap: wrap; }
+  .nav .pill { padding: 10px 20px; }
+}
