@@ -731,3 +731,25 @@ html { scrollbar-gutter: stable; }               /* no sideways shift on pages w
   .nav__links { gap: 24px; flex-wrap: wrap; }
   .nav .pill { padding: 10px 20px; }
 }
+
+/* ---------- Harriz: wider desktop layout (matches the 1440 Figma frames) ---------- */
+.case.hz { max-width: 868px; }
+.hz .case__text { font-size: 20px; line-height: 1.55; }
+.hz .case__eyebrow { font-size: 17px; }
+.hz .case__heading { font-size: clamp(38px, 8vw, 55px); }
+.hz .case__tagline { font-size: 22px; }
+.hz .hz-label { font-size: 15px; }
+.hz .hz-sub { font-size: 37px; line-height: 44px; }
+.hz .tabs__tab { font-size: 16px; }
+.hz .hz-box img { width: 210px; height: 210px; }
+.hz .hz-photos__a img { height: 325px; }
+.hz .hz-photos__b img { height: 154px; }
+.hz .hz-scroll__item { flex-basis: min(588px, 85%); }
+.hz .hz-row .zoom { width: 266px; }
+@media (max-width: 640px) {
+  .hz .case__text { font-size: 18px; }
+  .hz .hz-box img { width: 96px; height: 96px; }
+  .hz .hz-photos__a img { height: 150px; }
+  .hz .hz-photos__b img { height: 72px; }
+  .hz .hz-row .zoom { width: 120px; }
+}

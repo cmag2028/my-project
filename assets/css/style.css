@@ -320,3 +320,39 @@ html { scrollbar-gutter: stable; }               /* no sideways shift on pages w
   .nav-links { gap: 24px; flex-wrap: wrap; }
   .nav .btn { padding: 10px 20px; }
 }
+
+/* ---------- Work: category list ---------- */
+.cat-list { display: flex; flex-direction: column; }
+.cat-row { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "num arrow" "title arrow"; align-items: center; row-gap: 8px; padding: 48px 0 28px; border-bottom: 1px solid #e4e4e0; }
+.cat-row__num { grid-area: num; font-size: 16px; letter-spacing: .14em; color: var(--muted); }
+.cat-row__title { grid-area: title; font-family: var(--serif); font-weight: 300; font-size: clamp(36px, 4vw, 48px); line-height: 1.2; }
+.cat-row__arrow { grid-area: arrow; font-size: 36px; transition: transform .25s ease; }
+.cat-row:hover .cat-row__arrow { transform: translateX(6px); }
+.cat-row:hover .cat-row__title { color: var(--muted); }
+
+/* Archive covers that should show whole, not cropped */
+.card--fit .media { background: #fff; }
+.card--fit .media img { object-fit: contain; }
+
+/* ---------- Mini case studies (archive projects + photo albums) ---------- */
+.mini { padding: 56px 0 140px; }
+.facts { display: flex; flex-wrap: wrap; gap: 16px 80px; margin: 32px 0 0; }
+.facts dt { font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.facts dd { margin: 8px 0 0; font-family: var(--sans); font-size: 22px; line-height: 1.45; }
+.mini__desc { margin-top: 40px; font-size: clamp(19px, 1.8vw, 24px); line-height: 1.6; max-width: 1000px; }
+.mini__images { display: grid; gap: 32px; margin-top: 64px; }
+.mini__images img { width: 100%; height: auto; }
+.album { display: grid; gap: 32px; margin-top: 64px; }
+.album--3 { grid-template-columns: repeat(3, 1fr); }
+.album--2 { grid-template-columns: repeat(2, 1fr); }
+.album img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
+.mini__next { display: flex; flex-direction: column; gap: 10px; margin-top: 72px; padding-top: 40px; border-top: 1px solid #e4e4e0; }
+.mini__next-title { font-family: var(--serif); font-weight: 300; font-size: 38px; line-height: 1.2; }
+.mini__next:hover .mini__next-title { color: var(--muted); }
+@media (max-width: 760px) {
+  .album--3, .album--2 { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .mini__images { gap: 16px; margin-top: 40px; }
+  .facts { gap: 16px 40px; }
+  .facts dd { font-size: 18px; }
+  .mini__next-title { font-size: 30px; }
+}
