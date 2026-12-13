@@ -753,3 +753,34 @@ html { scrollbar-gutter: stable; }               /* no sideways shift on pages w
   .hz .hz-photos__b img { height: 72px; }
   .hz .hz-row .zoom { width: 120px; }
 }
+
+/* Harriz: name breakdown, ink swatches, exhibition */
+.hz .hz-first { margin-top: 48px; }
+.hz-name { display: flex; align-items: center; gap: 16px; margin-top: 28px; margin-bottom: 28px; }
+.hz-name .hz-def { flex: 1; }
+.hz-name__op { font-family: var(--serif); font-size: 40px; color: #999; }
+.hz-def { display: flex; flex-direction: column; gap: 10px; padding: 28px; border: 1px solid var(--accent); }
+.hz-def .case__text, .hz-def p { margin-top: 0; }
+.hz-def__word { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 64px; line-height: 1; }
+.hz-def--row { flex-direction: row; align-items: center; gap: 40px; padding: 36px 40px; margin-top: 24px; margin-bottom: 24px; }
+.hz-def--row .hz-def__word { font-size: 96px; }
+.hz-def--row > div { display: flex; flex-direction: column; gap: 8px; }
+.hz-note { margin-top: 20px; font-size: 15px; line-height: 22px; color: var(--muted); }
+.hz-def .hz-note { margin-top: 0; }
+.hz-swatches { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 28px; }
+.hz-swatch { margin: 0; display: flex; flex-direction: column; gap: 12px; font-size: 17px; }
+.hz-swatch span { display: block; height: 130px; border-radius: 8px; border: 1px solid rgba(0,0,0,.08); }
+.hz-aitz { display: flex; margin-top: 28px; }
+.hz-aitz .zoom { min-width: 0; }
+.hz-aitz a:nth-child(1) { flex: 697; } .hz-aitz a:nth-child(2) { flex: 681; } .hz-aitz a:nth-child(3) { flex: 726; } .hz-aitz a:nth-child(4) { flex: 756; }
+.hz-aitz img { display: block; width: 100%; height: auto; }
+@media (max-width: 640px) {
+  .hz-name { flex-direction: column; align-items: stretch; gap: 8px; }
+  .hz-name__op { text-align: center; font-size: 28px; }
+  .hz-def { padding: 20px; }
+  .hz-def__word { font-size: 48px; }
+  .hz-def--row { flex-direction: column; align-items: flex-start; gap: 16px; padding: 24px; }
+  .hz-def--row .hz-def__word { font-size: 64px; }
+  .hz-swatches { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .hz-swatch span { height: 90px; }
+}
